@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--bg: #0b1020;
+	--panel: #11162a;
+	--text: #f4f7ff;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	background: var(--bg);
+	color: var(--text);
+}
+
+.card {
+	background: var(--panel);
+	border-radius: 0.75rem;
+	padding: 1rem;
+}
+
